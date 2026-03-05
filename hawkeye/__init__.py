@@ -18,7 +18,8 @@ Quick Start:
 
 from hawkeye.kalman_filter import KalmanFilter2D
 from hawkeye.trajectory_predictor import TrajectoryPredictor
+from hawkeye.multi_tracker import MultiTracker
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 __author__ = "ByIbos"
-__all__ = ["KalmanFilter2D", "TrajectoryPredictor"]
+__all__ = ["KalmanFilter2D", "TrajectoryPredictor", "MultiTracker"]
